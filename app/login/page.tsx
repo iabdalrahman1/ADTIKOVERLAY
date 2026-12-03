@@ -1,0 +1,2 @@
+import './auth.css';
+export default function Login(){return <main className="auth"><a className="brand" href="/"><b>AD</b><span>TikOverlay</span></a><form><h1>مرحبًا بعودتك</h1><label>البريد الإلكتروني<input type="email" placeholder="name@example.com"/></label><label>كلمة المرور<input type="password" placeholder="••••••••"/></label><button>تسجيل الدخول</button><p>ليس لديك حساب؟ <a href="/register">إنشاء حساب</a></p></form></main>}

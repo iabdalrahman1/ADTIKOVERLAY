@@ -1,0 +1,2 @@
+import '../app/globals.css';
+export default function LiveRoom(){return <main><nav><a className="brand" href="/"><b>AD</b><span>TikOverlay</span></a></nav><section className="rooms"><span className="eyebrow">البث المباشر</span><h1>اختر غرفتك</h1><div className="grid">{['الجمال','الألعاب','الموسيقى','المناقشات'].map((x,i)=><article key={x}><div className="cover"><span>● مباشر</span><b>{[1248,892,645,319][i]} مشاهد</b></div><h3>غرفة {x}</h3><p>ضيف مميز <i>AD</i></p></article>)}</div></section></main>}

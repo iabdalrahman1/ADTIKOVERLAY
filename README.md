@@ -1,16 +1,14 @@
 # AD TikOverlay
 
-موقع واجهات RTL لبث الغرف المباشرة، مبني بـ Next.js وTypeScript.
+واجهة عربية RTL لاستكشاف غرف البث المباشر، مبنية بـ Next.js وTypeScript ومهيأة للنشر كصفحة ثابتة على GitHub Pages.
 
-## التشغيل
+## التشغيل المحلي
 
 ```bash
 npm install
 npm run dev
 ```
 
-الصفحات المتوفرة:
-- الصفحة الرئيسية `/`
-- غرف البث `/live-room`
-- تسجيل الدخول `/login`
-- إنشاء حساب `/register`
+الصفحات: `/`، `/live-room/`، `/login/`، `/register/`.
+
+يتم النشر تلقائيًا إلى GitHub Pages عند كل تحديث على فرع `main` عبر GitHub Actions.

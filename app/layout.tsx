@@ -1,6 +1,10 @@
 import type { Metadata } from 'next';
+import './globals.css';
 
-export const metadata: Metadata = { title: 'AD TikOverlay', description: 'منصة غرف البث المباشر' };
+export const metadata: Metadata = {
+  title: 'AD TikOverlay',
+  description: 'منصة غرف البث المباشر',
+};
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return <html lang="ar" dir="rtl"><body>{children}</body></html>;
